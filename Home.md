@@ -1,93 +1,125 @@
+声明:本wiki内容全部译自[原wiki](https://github.com/njthomson/SrvSurvey/wiki).未对原文内容进行任何修改,如有内容疑问请联系原作者,如对译文与原文的翻译错误可以在本仓库提交issues
+
 # SrvSurvey
 
-SrvSurvey is an independent third-party application for use with [Elite Dangerous](https://www.elitedangerous.com) by [Frontier Developments](https://frontier.co.uk). It provides on-screen assistance via overlay windows for players across a range of areas:
-- **Exobiology:** Track the location of organic scans and the distance required for the next scan. Track your rewards.
-- **Species predictions:** See what organic signals are likely on planets before you visit them.
-- **Ground target tracking:** Aiming guidance towards latitude/longitude co-ordinates.
-- **Guardian sites:** Track visited areas and the locations of items within Guardian ruins and structures, with interactive maps.
-- **Ram Tah helpers:** See what materials are needed for the Ram Tah missions, with an interactive map to guide you to the right obelisks.
-- **Exploration:** See and track the values of exploration rewards real-time as you scan. Track distances traveled, see planet details outside of the system map.
-- **Search tools:** Guidance for surveying regions of space - spherical around a central point and (🚧coming soon🚧) boxel surveys.
-- **Human settlement maps:** Interactive maps shows the locations of buildings and POIs like the alarm console, data-ports, med and battery packs, and more.
+SrvSurvey 是一款独立的第三方应用程序，专为 [Frontier Developments](https://frontier.co.uk) 开发的[《精英危险》](https://www.elitedangerous.com)设计。它通过覆盖窗口为玩家在多个领域提供屏幕上的辅助:
+- **外空生物学:** 追踪有机扫描的位置及下一次扫描所需的距离。追踪你的奖励。
+- **物种预测:** 在访问行星之前，查看其上可能存在的有机信号。
+- **地面目标跟踪:** 针对经纬度坐标的瞄准引导。
+- **守护者遗址:** 通过互动地图追踪已访问区域以及守护者遗迹和结构内物品的位置。
+- **拉姆·塔赫助手:** 查看拉姆·塔赫[Ram Tah]任务所需的材料，并通过互动地图指引你找到正确的方尖碑
+- **探索:** 在扫描时实时查看和追踪探索奖励的价值。追踪行进距离，查看系统地图外的行星详情。
+- **搜索工具:**空间区域勘测指南——围绕中心点的球形勘测及（🚧即将推出🚧）boxel(一种矩形阵列)勘测。
+- **人类聚居点地图:** 互动地图展示了建筑物和兴趣点的位置，如警报控制台、数据端口、医疗和电池包等。
 
-### How does this all work? 
-Like other 3rd party apps for Elite Dangerous, SrvSurvey works by analyzing journal files written by the game when played on a PC, tracking the location of the player at the time of various events. It uses this information to render overlay windows atop the game, updated in real-time as the player moves about. For the most part the application is fully automatic, players need to start the application and then just play the game. It will remain hidden until triggered by events from the game.
+### 这一切是如何运作的？
+与其他为《精英危险》设计的第三方应用程序类似，SrvSurvey 通过分析游戏在 PC 上运行时生成的日志文件来工作，追踪玩家在不同事件发生时的位置。它利用这些信息在游戏上方渲染覆盖窗口，并随着玩家的移动实时更新。该应用大部分情况下是全自动的，玩家只需启动应用然后正常游戏即可。它会保持隐藏状态，直到被游戏中的事件触发。
 
 ![image](https://github.com/njthomson/SrvSurvey/assets/3903773/50b1f530-e618-4939-bcaf-cf4f88afc936)
-*Overlays for organic scanning*
-# Installation
-SrvSurvey is distributed two ways:
-- **(Recommended)** An official signed build is available through [the Windows App Store](https://www.microsoft.com/store/productId/9NGT6RRH6B7N). This is updated less often but with higher quality.
-- An unsigned build is available through [GitHub releases](https://github.com/njthomson/SrvSurvey/releases), updated frequently. Simply download the .zip file and run `setup.exe`. You will need to manually uninstall a previous version, but you will not lose your prior settings or surveys. 
-    - Alternatively, you can just unzip and run `SrvSurvey.exe` from anywhere.
-    - Note: some firewall/anti-virus software will block if you attempt to run it from under the Downloads folder.
-# General usage:
-SrvSurvey uses various overlay windows that will appear automatically at suitable times, like when arriving at Guardian Ruins or when scanning for biological signals, and will close automatically when no longer useful. These can be disabled individually in settings if specific ones are not wanted.
-**For the most common uses of SrvSurvey, see:**
-- **[Organic Scanning](./Organic-Scanning)**
-- **[Surveying Guardian Sites](./Surveying-Guardian-Sites)**
-- **[Ram Tah Missions](./Ram-Tah-Missions)**
-The main window of SrvSurvey is not really the interesting part but provides access to the features below. It otherwise shows a brief summary of your game status and can be safely ignored. It is worth looking in Settings once in a while as there are further abilities in there not enabled by default.
+*有机扫描的覆盖层*
+# 安装
+SrvSurvey 有两种分发方式:
+- **(推荐)** [Windows 应用商店](https://www.microsoft.com/store/productId/9NGT6RRH6B7N)提供官方签名版本。此版本更新频率较低，但质量更高。 
+- 一个未签名的构建版本可通过 [GitHub发布页](https://github.com/njthomson/SrvSurvey/releases)获取，且会频繁更新。只需下载.zip 文件并运行 setup.exe 。您需要手动卸载旧版本，但不会丢失之前的设置或调查数据。 
+    - 或者，您也可以直接解压并从任意位置运行 `SrvSurvey.exe`
+    - 注意：某些防火墙/杀毒软件会阻止您从“下载”文件夹中运行该程序。
+# 一般用法:
+SrvSurvey 使用多种覆盖窗口，这些窗口会在适当的时候自动出现，比如到达守护者遗迹或扫描生物信号时，并在不再有用时自动关闭。如果不想要特定的窗口，可以在设置中单独禁用它们。
+
+**有关 SrvSurvey 最常见用途，请参阅:**
+- **[有机扫描](./Organic-Scanning)**
+- **[调查守护者地点](./Surveying-Guardian-Sites)**
+- **[拉姆·塔赫任务](./Ram-Tah-Missions)**
+
+SrvSurvey 的主窗口并不是最有趣的部分，但它提供了访问以下功能的途径。此外，它还会显示游戏状态的简要摘要，可以安全地忽略。偶尔查看一下设置是值得的，因为那里有更多默认未启用的功能。
+
 ![image](https://github.com/njthomson/SrvSurvey/assets/3903773/b31e4456-68dd-4f1d-816d-2da75eaaa846)
-On the main window:
-- Set target lat/long co-ordinates via `Set target` button, see Tracking ground targets.
-- Set the central system for Spherical searching via `Sphere limit` button, see Spherical searches.
-- View a table of all known Guardian Ruins, Structures and Beacons via `All Guardian Sites` [see details here](./Surveying-Guardian-Sites#finding-ruins-and-structures), or view survey maps from specific sites via `Survey Maps`[see details here] (./Surveying-Guardian-Sites#reviewing-surveys).
-- See which logs are needed for Ram Tah missions, [see details here](./Ram-Tah-Missions)
-- In settings, Screenshot conversions, [see details below](#screenshot-conversions).
-# Targeting lat/long co-ordinates
-Use the `Set target` on the main window to set target lat/long co-ordinates:
+
+在主窗口上:
+- 通过 `Set target` 按钮设置目标经纬度坐标，参见跟踪地面目标。
+- 通过 `Sphere limit` 按钮设置球形搜索的中心系统，参见球形搜索。
+- 通过 `All Guardian Sites` 查看所有已知的守护者遗迹、结构和信标的表格，[详见此处](./Surveying-Guardian-Sites#finding-ruins-and-structures), 或通过 `Survey Maps` 查看特定地点的勘测地图[详见此处](./Surveying-Guardian-Sites#reviewing-surveys)
+- 查看 Ram Tah 任务需要哪些日志，[详见此处](./Ram-Tah-Missions)
+- 在设置中，截图转换，[详情见下文](# 截图转换)
+# 以经纬度坐标对目标定位
+使用主窗口上的 `Set target` 来设置目标经纬度坐标:
+
 ![image](https://github.com/njthomson/SrvSurvey/assets/3903773/4f33e507-5c4d-42ef-9c39-63e95ea8d865)
-When you are close to a landable body an overlay will appear showing distance and the heading to that target location. The arrow points relative to the current ship heading: up is straight ahead, turn left if the arrow is to the left, etc. The arrow fills with yellow as you approach your target, suggesting when to engage orbital glide.
+
+当你接近可着陆的天体时，会出现一个叠加层，显示距离和前往目标位置的航向。箭头相对于当前飞船航向指示方向：向上表示正前方，箭头向左则需左转，以此类推。随着你接近目标，箭头会逐渐填充黄色，提示何时进入轨道滑行阶段。
+
 ![image](https://github.com/njthomson/SrvSurvey/assets/3903773/bcdbb7e5-bcc5-4528-966f-4dd7240f4459)
-# Spherical searching
-On occasion there is need or desire to visit all systems within some distance of a given system. Use the button `Sphere limit` on the main window to establish a central system and distance:
+
+# 球形搜索
+有时需要或希望访问指定星系附近一定距离内的所有星系。使用主窗口上的按钮 Sphere limit 来设置中心星系和距离:
+
 ![image](https://github.com/njthomson/SrvSurvey/assets/3903773/25884008-1345-44c0-aee9-58b7de58f0ff)
-Once active an overlay will appear top right in the Gal Map measuring distances from that central system to the targeted system, showing green if within the distance or red if not:
+
+一旦激活，覆盖层将出现在 银河地图 的右上角，测量从中心星系到目标星系的距离，如果在距离内则显示绿色，否则显示红色:
+
 ![image](https://github.com/njthomson/SrvSurvey/assets/3903773/56e7ee83-d9af-4d16-a57b-86601b5b2787)
-# Screenshot conversions:
-Whilst similar abilities are available in other companion apps for Elite Dangerous, SrvSurvey optimizes the process for Guardian sites by:
-- Stamping site details into the corner of images, eg: Ruins number, lat/long, heading, etc.
-![image](https://github.com/njthomson/SrvSurvey/assets/3903773/7c6c980f-2ed1-48ae-a243-9fd7e84d0ec8)
-- Including Ruins number in filenames.
-- Using Aerial assistance : shows a guide for keeping your ship aligned above the origin of a ruins as you ascend to a suitable altitude. This makes it easy to take whole site screenshots from a consistent position, accurate within meters. Once you reach that target altitude, visual guides appear to help align the external camera view exactly over the site in question.
+
+# 截图转换:
+虽然《精英危险》的其他辅助应用也具备类似功能，但 SrvSurvey 通过以下方式为守护者地点优化了流程:
+- 将遗址编号、经纬度、朝向等详细信息印在图像的角落。例如:
+
+  ![image](https://github.com/njthomson/SrvSurvey/assets/3903773/7c6c980f-2ed1-48ae-a243-9fd7e84d0ec8)
+- 在文件名中包含遗迹编号。
+- 使用空中辅助：在您升至合适高度时，显示指南以保持您的飞船与遗迹原点对齐。这使得从一致的位置拍摄整个遗址的截图变得容易，精确到米以内。一旦达到目标高度，视觉指南将出现，帮助将外部摄像头视图精确对准相关遗址。
 ![image](https://github.com/njthomson/SrvSurvey/assets/3903773/26cc2a80-c8ab-452b-bccf-168935e68dca)
-- Making a copy of aligned aerial screenshots in folders per type. Hence you will have a folder `Aerial Alpha` with only Alpha site images, and another for Beta, Gamma, etc respectively.
+- 将按类型对齐的航拍截图复制到各自的文件夹中。因此，您将拥有一个仅包含 Alpha 地点图像的文件夹 `Aerial Alpha` ，以及分别用于 Beta、Gamma 等的其他文件夹。
 ![image](https://github.com/njthomson/SrvSurvey/assets/3903773/6662b415-54b3-47e9-8b85-5da08e6ed96b)
-- As Alpha sites are less square than the others, there is an option to rotate them. This takes advantage that monitors are typically aligned landscape not portrait, enabling higher quality images that are then rotated to be portrait:
+- 由于 Alpha 地点不如其他地点方正，因此提供了旋转它们的选项。这利用了显示器通常横向而非纵向对齐的特点，从而生成更高质量的图像，随后将其旋转为纵向显示:
 ![image](https://github.com/njthomson/SrvSurvey/assets/3903773/2cad70af-b0d4-4b08-9352-5c46baeab051)
-# Message commands
-Some aspects of SrvSurvey can be controlled by sending a local message in game, with a few abilities only possible through such commands. This is the complete list of all commands and when they can be used:
-### Valid on any planet or moon:
-`.target here` Use your current location lat/long as the target location. Target lat/long guidance overlay will appear. See [more info above](#Targeting-lat/long-co-ordinates).
-`.target off` Hide the target lat/long guidance overlay.
-`.target on` Show the target lat/long guidance overlay.
-### Valid at Guardian Ruins
-`.note <stuff>` Append "stuff" to your notes for this site. Notes can be seen in the table of all ruins and edited in the map viewer.
-`z <number>` Change the map zoom level to the given number, there is no dot prefix. Valid ranges are "0.2" through "4.0". Best values are zoom out:"0.5", zoom in: "2", zoom middle: "1".
-`.site [ alpha | beta | gamma ]` Set the current site type as given.
-`.heading` **Either:** Invoke site heading mode with the aiming grid. **Or if already in site heading mode:** sets your current heading as the site heading.
-`.heading <number>` Set site heading with the given number.
-`.tower` Set Relic Tower heading using your current heading.
-`.tower <number>` Set Relic Tower heading with the given number.
-`.empty` Record the currently selected Item location as an empty puddle.
-`.aerial` Invoke aerial assistance mode, for when taking aerial screenshots of the whole site.
-`.map` Restore map mode, after using aerial assistance.
-`.aim` Show the aiming assistance overlay depending on ...
-- Relic Tower heading - if on foot.
-- Aerial assistance for Alpha, Beta or Gamma sites - requires you reach target altitude to become visible.
-- Aiming assistance is not shown when in the SRV.
-### Valid at any time
-`.kill` Immediately closes SrvSurvey.
-## Coming soon
-### When bio scanning
-`+<name>` Add a named tracker for your current location, you may add 4 locations per name. The locations are ordered by distance, closest on the left.
-> The name can be any single word. If the word is the first 3 letters of a genus, the full genus name will be used. Eg: `+tus` will add a tracker for `Tussock`, `+bac` for `Bacterium`. This applies to the following commands too.
-`-<name>` Remove the closest tracked location with that name.
-`=<name>` Remove the furthest tracked location with that name.
-`--<name>` Remove all tracked locations by that name.
-`---` Remove all tracked locations from all groups. This is good for cleaning up when leaving or arriving at a planet. 
-### Landscape signal surveying
-Commands to help those participating in Canonn's Landscape signal expedition (https://canonn.science/codex/landscape-expedition/):
-`.submit <extra notes>` Opens the Canonn Landscape signal survey form (https://canonn.fyi/landscape_report), pre-populated based on the number of planets you have FSS'd or DSS'd.
-`.nextSystem` If you have reserved a block of systems to survey via (https://canonn.fyi/landscape_reservations), this will retrieve the next system reserved for your commander. It will display the name in the bottom left corner and copy it into the clipboard.
+# 消息命令
+SrvSurvey 的某些方面可以通过在游戏中发送本地消息来控制，其中一些功能只能通过此类命令实现。以下是所有命令的完整列表及其使用时机:
+### 在任何行星或月球上均有效:
+`.target here` 使用您当前位置的经纬度作为目标位置。目标经纬度引导覆盖层将显示。更多信息请[参见上文](# 以经纬度坐标对目标定位).
+
+`.target off` 隐藏目标经纬度引导叠加层
+
+`.target on` 显示目标经纬度引导叠加层
+### 在守护者遗迹有效
+`.note <stuff>` 在此地点的笔记中追加“stuff”。笔记可在所有遗迹的表格中查看，并在地图查看器中编辑。.
+
+`z <number>` 将地图缩放级别更改为指定数字，无需加前缀。有效范围为“0.2”到“4.0”。最佳值为缩小：“0.5”，放大：“2”，中等缩放：“1”
+
+`.site [ alpha | beta | gamma ]` 将当前地点类型设置为指定类型。
+
+`.heading` **要么**：使用瞄准网格调用地点航向模式。**如果已经处于地点航向模式**：将当前航向设置为地点航向。
+
+`.heading <number>` 使用指定的数字设置地点航向。
+
+`.tower` 使用您当前的航向设置遗迹塔的朝向。
+
+`.tower <number>` 使用指定的数字设置遗迹塔的朝向。
+
+`.empty` 将当前选中的物品位置记录为空水坑。
+
+`.aerial` 启动空中辅助模式，用于对整个场地进行空中截图。
+
+`.map` 使用空中辅助后恢复地图模式。
+
+`.aim` 根据以下状态显示瞄准辅助叠加层
+- 遗迹塔方向 - 如果是步行模式
+- 对阿尔法、贝塔或伽玛地点的空中支援——需达到目标高度才能被看见
+- 在 SRV 中时不显示瞄准辅助。
+### 随时有效
+`.kill` 立即关闭 SrvSurvey。
+## 即将推出
+### 当生物扫描时
+`+<name>` 为当前位置添加一个命名的追踪器，每个名称最多可添加 4 个位置。位置按距离排序，最近的排在左边。
+> 名称可以是任何单个单词。如果该单词是某个属名的前三个字母，则将使用完整的属名。例如： `+tus` 将为 `Tussock` 添加一个追踪器， `+bac` 为 `Bacterium` 。这也适用于以下命令。
+`-<name>` 移除具有该名称的最近跟踪位置。
+
+`=<name>` 移除具有该名称的最远追踪位置。
+
+`--<name>` 移除所有以该名称追踪的位置。
+
+`---` 从所有群组中移除所有已追踪的位置。这在离开或到达星球时进行清理非常有用。
+### 景观信号测量
+帮助参与 Canonn 景观信号探险（https://canonn.science/codex/landscape-expedition/）的指令：
+
+`.submit <extra notes>` 打开 Canonn 景观信号调查表（https://canonn.fyi/landscape_report），根据您已进行 FSS 或 DSS 扫描的行星数量预填信息。
+
+`.nextSystem` 如果您已通过 (https://canonn.fyi/landscape_reservations) 预留了一组星系进行勘测，此操作将检索为您的指挥官预留的下一个星系。它将在左下角显示星系名称并将其复制到剪贴板。
