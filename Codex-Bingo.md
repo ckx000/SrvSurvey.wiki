@@ -4,6 +4,7 @@
 ### 导入旧发现
 
 SrvSurvey 仅了解其在运行期间扫描的内容。使用右下角菜单开始[扫描所有旧日志文件](Old-Journal-Processor)，或直接从 Canonn Challenge(canonn的线上数据库) 导入您的进度。
+
 ![image](https://github.com/user-attachments/assets/c9664e4b-bf36-498d-ad60-7b06c9d2c087)
 ### 特性
 - 点击您个人树中的任何发现，即可揭示您找到该事物的地点和时间。
