@@ -40,7 +40,7 @@ SrvSurvey 的主窗口并不是最有趣的部分，但它提供了访问以下�
 - 通过 `Sphere limit` 按钮设置球形搜索的中心系统，参见球形搜索。
 - 通过 `All Guardian Sites` 查看所有已知的守护者遗迹、结构和信标的表格，[详见此处](./Surveying-Guardian-Sites#finding-ruins-and-structures), 或通过 `Survey Maps` 查看特定地点的勘测地图[详见此处](./Surveying-Guardian-Sites#reviewing-surveys)
 - 查看 Ram Tah 任务需要哪些日志，[详见此处](./Ram-Tah-Missions)
-- 在设置中，截图转换，[详情见下文](# 截图转换)
+- 在设置中，截图转换，[详情见下文](#截图转换)
 # 以经纬度坐标对目标定位
 使用主窗口上的 `Set target` 来设置目标经纬度坐标:
 
@@ -74,7 +74,7 @@ SrvSurvey 的主窗口并不是最有趣的部分，但它提供了访问以下�
 # 消息命令
 SrvSurvey 的某些方面可以通过在游戏中发送本地消息来控制，其中一些功能只能通过此类命令实现。以下是所有命令的完整列表及其使用时机:
 ### 在任何行星或月球上均有效:
-`.target here` 使用您当前位置的经纬度作为目标位置。目标经纬度引导覆盖层将显示。更多信息请[参见上文](# 以经纬度坐标对目标定位).
+`.target here` 使用您当前位置的经纬度作为目标位置。目标经纬度引导覆盖层将显示。更多信息请[参见上文](#以经纬度坐标对目标定位).
 
 `.target off` 隐藏目标经纬度引导叠加层
 
@@ -118,8 +118,8 @@ SrvSurvey 的某些方面可以通过在游戏中发送本地消息来控制，�
 
 `---` 从所有群组中移除所有已追踪的位置。这在离开或到达星球时进行清理非常有用。
 ### 景观信号测量
-帮助参与 Canonn 景观信号探险（https://canonn.science/codex/landscape-expedition/）的指令：
+帮助参与 Canonn 景观信号探险(https://canonn.science/codex/landscape-expedition/)的指令：
 
-`.submit <extra notes>` 打开 Canonn 景观信号调查表（https://canonn.fyi/landscape_report），根据您已进行 FSS 或 DSS 扫描的行星数量预填信息。
+`.submit <extra notes>` 打开 Canonn 景观信号调查表(https://canonn.fyi/landscape_report)，根据您已进行 FSS 或 DSS 扫描的行星数量预填信息。
 
 `.nextSystem` 如果您已通过 (https://canonn.fyi/landscape_reservations) 预留了一组星系进行勘测，此操作将检索为您的指挥官预留的下一个星系。它将在左下角显示星系名称并将其复制到剪贴板。
