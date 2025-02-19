@@ -118,8 +118,8 @@ SrvSurvey 的某些方面可以通过在游戏中发送本地消息来控制，�
 
 `---` 从所有群组中移除所有已追踪的位置。这在离开或到达星球时进行清理非常有用。
 ### 景观信号测量
-帮助参与 Canonn 景观信号探险(https://canonn.science/codex/landscape-expedition/)的指令：
+帮助参与 Canonn 景观信号探险 (https://canonn.science/codex/landscape-expedition/) 的指令：
 
-`.submit <extra notes>` 打开 Canonn 景观信号调查表(https://canonn.fyi/landscape_report)，根据您已进行 FSS 或 DSS 扫描的行星数量预填信息。
+`.submit <extra notes>` 打开 Canonn 景观信号调查表 (https://canonn.fyi/landscape_report) ，根据您已进行 FSS 或 DSS 扫描的行星数量预填信息。
 
 `.nextSystem` 如果您已通过 (https://canonn.fyi/landscape_reservations) 预留了一组星系进行勘测，此操作将检索为您的指挥官预留的下一个星系。它将在左下角显示星系名称并将其复制到剪贴板。
