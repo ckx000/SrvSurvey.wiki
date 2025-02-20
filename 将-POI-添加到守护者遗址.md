@@ -20,13 +20,13 @@
 
 ![image](https://github.com/njthomson/SrvSurvey/assets/3903773/1ce4e7f5-39e2-4ff7-8cc2-284daba9ca86)
 # 方向性 POI
-Pylons 和 Component Towers 要求你在输入 `.add pylon` 或 `.add component` 之前面向特定方向。为了获得最佳效果，在 **发送消息前** 立即切换武器或工具——这会使游戏更新 SrvSurvey 读取的位置和朝向。
-## 添加 Pylons
+光能塔(Pylon) 和 Component Towers 要求你在输入 `.add pylon` 或 `.add component` 之前面向特定方向。为了获得最佳效果，在 **发送消息前** 立即切换武器或工具——这会使游戏更新 SrvSurvey 读取的位置和朝向。
+## 添加 光能塔(Pylons)
 添加塔楼时，务必朝向与射击灯光激活所需相同的方向:
 
 ![image](https://github.com/njthomson/SrvSurvey/assets/3903773/7992a76b-d0bc-4654-8d29-114c3b2e1154)
 ![image](https://github.com/njthomson/SrvSurvey/assets/3903773/7ab64be7-3043-4fac-acce-3d248f62ace0)
-## 添加 Component Towers
+## 添加 组件塔(Component Towers)
 添加组件塔(Component Towers)时，您应站在第二高的部分，面向最高处，使前方的边缘与您的脚垂直:
 
 ![image](https://github.com/njthomson/SrvSurvey/assets/3903773/71606fbb-7ab7-4630-80e2-674697ae0c26)
