@@ -28,7 +28,7 @@ SrvSurvey 使用多种覆盖窗口，这些窗口会在适当的时候自动出�
 
 **有关 SrvSurvey 最常见用途，请参阅:**
 - **[有机扫描](./Organic-Scanning)**
-- **[调查守护者地点](./Surveying-Guardian-Sites)**
+- **[调查守护者地点](./勘察守护者遗址)**
 - **[拉姆·塔赫任务](./Ram-Tah-Missions)**
 
 SrvSurvey 的主窗口并不是最有趣的部分，但它提供了访问以下功能的途径。此外，它还会显示游戏状态的简要摘要，可以安全地忽略。偶尔查看一下设置是值得的，因为那里有更多默认未启用的功能。
@@ -38,8 +38,8 @@ SrvSurvey 的主窗口并不是最有趣的部分，但它提供了访问以下�
 在主窗口上:
 - 通过 `Set target` 按钮设置目标经纬度坐标，参见跟踪地面目标。
 - 通过 `Sphere limit` 按钮设置球形搜索的中心系统，参见球形搜索。
-- 通过 `All Guardian Sites` 查看所有已知的守护者遗迹、结构和信标的表格，[详见此处](./Surveying-Guardian-Sites#finding-ruins-and-structures), 或通过 `Survey Maps` 查看特定地点的勘测地图[详见此处](./Surveying-Guardian-Sites#reviewing-surveys)
-- 查看 Ram Tah 任务需要哪些日志，[详见此处](./Ram-Tah-Missions)
+- 通过 `All Guardian Sites` 查看所有已知的守护者遗迹、结构和信标的表格，[详见此处](./勘察守护者遗址#寻找废墟与建筑), 或通过 `Survey Maps` 查看特定地点的勘测地图[详见此处](./勘察守护者遗址#回顾调查)
+- 查看 Ram Tah 任务需要哪些日志，[详见此处](./拉姆‐塔赫\(Ram‐Tah\)任务)
 - 在设置中，截图转换，[详情见下文](#截图转换)
 # 以经纬度坐标对目标定位
 使用主窗口上的 `Set target` 来设置目标经纬度坐标:
