@@ -6,8 +6,8 @@ SrvSurvey 是 Cmdr **Grinning2001** 的独立作品，最初是作为帮助调�
 我预计《精英危险》中的任何项目都不会是真正的个人努力，SrvSurvey 也不例外。我感谢《精英危险》开发者社区及其愿意分享代码、设计并帮助其他工程师的意愿，特别是:
 
 - Cmdr **NoFoolLikeOne** - 因在 Canonn API 上的杰出服务而受到表彰。这些 API 是许多 SrvSurvey 功能背后的动力：外星生物学、图鉴图像、图鉴宾果游戏以及识别人类定居点类型.
-- Cmdr **Spansh** - 因为SrvSurvey，像我们大多数社区运行一样，依赖于他网站的搜索能力.
-- Cmdr **MattG** - 因其探索奖励公式及在生物洞察领域的鼓舞人心的工作.
+- Cmdr **Spansh** - 因为SrvSurvey和我们社区的大多数人一样，都依赖其网站的搜索功能。
+- Cmdr **MattG** - 因其在生物探索领域的探索奖励公式及激励性工作。
 - Cmdr **Alot** - 感谢分享来自 EDTS 的用于编码/解码星区名称的 Python 代码.
 - *EliteDangerousRegionMap* 项目将恒星系统坐标映射到银河区域.
 - Cmdrs **VerticalBlank** & **T'Kael** - 感谢分享来自 EDDI 的字符串资源.
